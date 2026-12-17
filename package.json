@@ -1,16 +1,16 @@
 {
   "name": "local-setup",
   "version": "1.0.0",
-  "description": "This repo contains all the necessary files to set up a repo.",
+  "description": "Directory scaffold for separating Node.js API handlers, domain logic and infrastructure.",
   "main": "src/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "check": "node --check src/index.js && node --check .eslintrc.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/thechenyuzhang/node-local-setup.git"
   },
-  "author": "Charlie Chenyu Zhang",
+  "author": "Chenyu Zhang",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/thechenyuzhang/node-local-setup/issues"
